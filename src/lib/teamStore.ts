@@ -20,7 +20,7 @@ export const DEFAULT_TEAM: TeamMember[] = [
     experience: "28+ Years",
     email: "info@aaspacesinfra.com",
     photo: "/assets/team/upender-reddy.jpg",
-    accent: "#0f2b48",
+    accent: "#0E3B2D",
     qualification: "",
   },
   {
@@ -175,7 +175,7 @@ export async function addTeamMember(data: Omit<TeamMember, "id">): Promise<TeamM
   const newMember: TeamMember = {
     ...data,
     id: newUuid,
-    accent: data.accent || "#0f2b48",
+    accent: data.accent || "#0E3B2D",
   };
 
   // 1. Save to local storage

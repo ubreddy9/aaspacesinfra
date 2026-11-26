@@ -81,7 +81,7 @@ export default function AdminLoginPage() {
               marginBottom: 24,
             }}
           >
-            <Shield size={26} color="hsl(28 95% 58%)" />
+            <Shield size={26} color="#F16A1B" />
           </div>
 
           <h1
@@ -102,7 +102,7 @@ export default function AdminLoginPage() {
           <div style={{ marginBottom: 20 }}>
             <label
               htmlFor="pin"
-              style={{ display: 'block', fontSize: 12, fontWeight: 700, color: 'hsl(28 95% 58%)', marginBottom: 8, letterSpacing: '0.08em', textTransform: 'uppercase' }}
+              style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#F16A1B', marginBottom: 8, letterSpacing: '0.08em', textTransform: 'uppercase' }}
             >
               Access PIN
             </label>

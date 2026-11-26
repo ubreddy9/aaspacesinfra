@@ -45,7 +45,7 @@ export default function LoadingScreen() {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
-        background: "hsl(194 65% 9%)",
+        background: "#0A2A1F",
         transition: "opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
         opacity: exiting ? 0 : 1,
         transform: exiting ? "scale(1.02)" : "scale(1)",
@@ -62,7 +62,7 @@ export default function LoadingScreen() {
           width: 520,
           height: 380,
           borderRadius: "50%",
-          background: "radial-gradient(circle, hsl(42 54% 74% / 0.12) 0%, hsl(179 38% 75% / 0.04) 45%, transparent 70%)",
+          background: "radial-gradient(circle, hsl(22 89% 52% / 0.16) 0%, hsl(161 62% 14% / 0.1) 45%, transparent 70%)",
           pointerEvents: "none",
         }}
       />
@@ -73,7 +73,7 @@ export default function LoadingScreen() {
         style={{
           position: "absolute",
           inset: 0,
-          opacity: 0.15,
+          opacity: 0.12,
           pointerEvents: "none",
         }}
       />
@@ -93,12 +93,12 @@ export default function LoadingScreen() {
         <div
           style={{
             animation: "loader-logo-reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards",
-            filter: "drop-shadow(0 12px 36px hsl(194 70% 5% / 0.6))",
+            filter: "drop-shadow(0 12px 36px rgba(0,0,0,0.4))",
           }}
         >
           <img
             src="/assets/brand/logo-light.png"
-            alt="AA Spaces Infra"
+            alt="AA Spaces Infra - PEB Engineered for Strength"
             style={{
               height: 105,
               maxHeight: 115,
@@ -114,18 +114,18 @@ export default function LoadingScreen() {
         <p
           style={{
             marginTop: 22,
-            fontSize: "clamp(9px, 2.5vw, 11px)",
+            fontSize: "clamp(10px, 2.5vw, 12px)",
             fontFamily: '"Space Grotesk", sans-serif',
             fontWeight: 700,
-            color: "hsl(42 54% 74%)",
+            color: "#F16A1B",
             textTransform: "uppercase",
-            letterSpacing: "clamp(0.12em, 2vw, 0.22em)",
+            letterSpacing: "clamp(0.14em, 2vw, 0.24em)",
             padding: "0 16px",
             maxWidth: "90vw",
             animation: "loader-sub-reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both",
           }}
         >
-          Pre-Engineered Steel Infrastructure
+          PEB - Engineered for Strength
         </p>
 
         {/* Precision Engineering Beam Progress Line */}
@@ -134,7 +134,7 @@ export default function LoadingScreen() {
             marginTop: 32,
             width: "min(220px, 65vw)",
             height: 2,
-            background: "hsl(194 40% 18%)",
+            background: "rgba(255, 255, 255, 0.1)",
             borderRadius: 999,
             overflow: "hidden",
             position: "relative",
@@ -145,7 +145,7 @@ export default function LoadingScreen() {
             style={{
               height: "100%",
               width: "100%",
-              background: "linear-gradient(90deg, hsl(179 38% 75%), hsl(42 54% 74%), hsl(179 38% 75%))",
+              background: "linear-gradient(90deg, #F16A1B, #FFA15C, #F16A1B)",
               borderRadius: 999,
               animation: "precision-beam 1.25s cubic-bezier(0.4, 0, 0.2, 1) forwards",
             }}

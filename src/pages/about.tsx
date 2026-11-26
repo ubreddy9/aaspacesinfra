@@ -70,17 +70,21 @@ export default function AboutPage() {
 
       <main className="w-full bg-white text-slate-800 font-sans">
         
-        {/* Simple Clean Banner (Exact PebSol Style) */}
-        <section className="bg-slate-50 border-b border-slate-200 py-16 text-center">
-          <div className="max-w-4xl mx-auto px-4 space-y-3">
-            <span className="text-blue-700 font-bold uppercase tracking-wider text-xs bg-blue-100 px-3 py-1 rounded-full">
+        {/* Page Hero Banner — Trionn-quality */}
+        <section className="relative bg-[#0A2A1F] py-24 text-white overflow-hidden">
+          <div className="absolute inset-0 opacity-[0.04]"
+            style={{ backgroundImage: 'repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }} />
+          <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#F16A1B] via-[#F16A1B]/60 to-transparent" />
+          <div className="max-w-4xl mx-auto px-6 sm:px-8 text-center space-y-5 relative z-10">
+            <span className="text-[#F16A1B] text-[11px] font-black uppercase tracking-[0.3em]">
               Our Journey &amp; Engineering Heritage
             </span>
-            <h1 className="text-3xl sm:text-5xl font-black font-['Barlow'] uppercase text-[#0f2b48] tracking-tight">
+            <h1 className="font-['Barlow'] font-black text-white uppercase leading-tight tracking-tight"
+              style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
               About AA Spaces
             </h1>
-            <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              PEB- Engineered to strength. Building robust, scalable, and turnkey structural steel infrastructure across India.
+            <p className="text-slate-300 text-base max-w-2xl mx-auto leading-relaxed">
+              PEB – Engineered for Strength. Building robust, scalable, and turnkey structural steel infrastructure across India.
             </p>
           </div>
         </section>
@@ -91,10 +95,10 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               
               <div className="space-y-6">
-                <span className="text-blue-700 font-bold text-xs uppercase tracking-wider bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
+                <span className="text-[#0E3B2D] font-bold text-xs uppercase tracking-wider bg-[#0E3B2D]/8 border border-[#0E3B2D]/15 px-3 py-1 rounded-full">
                   Building with Structural Integrity
                 </span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f2b48] font-['Barlow'] uppercase">
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0E3B2D] font-['Barlow'] uppercase">
                   A Journey of Innovation &amp; Turnkey Precision
                 </h2>
                 <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
@@ -109,11 +113,11 @@ export default function AboutPage() {
 
                 <div className="grid grid-cols-2 gap-4 pt-2">
                   <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                    <div className="text-2xl font-black text-blue-600 font-['Barlow']">1.2M+ sq.ft</div>
+                    <div className="text-2xl font-black text-[#F16A1B] font-['Barlow']">1.2M+ sq.ft</div>
                     <div className="text-xs text-slate-500 font-semibold uppercase">PEB Projects Executed</div>
                   </div>
                   <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                    <div className="text-2xl font-black text-[#0f2b48] font-['Barlow']">Shadnagar</div>
+                    <div className="text-2xl font-black text-[#0E3B2D] font-['Barlow']">Shadnagar</div>
                     <div className="text-xs text-slate-500 font-semibold uppercase">Heavy Fabrication Plant</div>
                   </div>
                 </div>
@@ -129,10 +133,10 @@ export default function AboutPage() {
                   />
                   <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between">
                     <div>
-                      <span className="text-xs font-bold text-blue-700 uppercase">Manufacturing Hub</span>
-                      <h4 className="text-base font-bold text-[#0f2b48] font-['Barlow']">Shadnagar Plant, Telangana</h4>
+                      <span className="text-xs font-bold text-[#0E3B2D] uppercase">Manufacturing Hub</span>
+                      <h4 className="text-base font-bold text-[#0E3B2D] font-['Barlow']">Shadnagar Plant, Telangana</h4>
                     </div>
-                    <span className="text-xs bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded">
+                    <span className="text-xs bg-[#0E3B2D]/10 text-[#0E3B2D] font-bold px-3 py-1 rounded">
                       ISO 9001:2015
                     </span>
                   </div>
@@ -148,10 +152,10 @@ export default function AboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div className="text-center max-w-xl mx-auto mb-12 space-y-2">
-              <span className="text-blue-700 font-bold uppercase tracking-wider text-xs bg-blue-100 px-3 py-1 rounded-full">
+              <span className="text-[#0E3B2D] font-bold uppercase tracking-wider text-xs bg-[#0E3B2D]/10 px-3 py-1 rounded-full">
                 Growth Milestones
               </span>
-              <h3 className="text-2xl sm:text-3xl font-bold text-[#0f2b48] font-['Barlow'] uppercase">
+              <h3 className="text-2xl sm:text-3xl font-bold text-[#0E3B2D] font-['Barlow'] uppercase">
                 How AA Spaces Evolved
               </h3>
             </div>
@@ -159,32 +163,32 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="text-xs font-bold text-blue-600 font-mono">PHASE 1</div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Structural Foundations</h4>
+                <div className="text-xs font-bold text-[#F16A1B] font-mono">PHASE 1</div>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Structural Foundations</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Began delivering specialized secondary structural framing, industrial sheds, and custom-engineered heavy steel trusses in Hyderabad.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="text-xs font-bold text-blue-600 font-mono">PHASE 2</div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Tekla 3D BIM Integration</h4>
+                <div className="text-xs font-bold text-[#F16A1B] font-mono">PHASE 2</div>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Tekla 3D BIM Integration</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Adopted full in-house Tekla 3D structural engineering and connection detailing, eliminating site clashes and cutting design turnaround by 40%.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="text-xs font-bold text-blue-600 font-mono">PHASE 3</div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Shadnagar Plant Campus</h4>
+                <div className="text-xs font-bold text-[#F16A1B] font-mono">PHASE 3</div>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Shadnagar Plant Campus</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Commissioned the dedicated heavy manufacturing facility in Shadnagar, Telangana, adding automated SAW portal welding and continuous cold roll-forming lines.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="text-xs font-bold text-blue-600 font-mono">TODAY &amp; BEYOND</div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Pan-India Turnkey</h4>
+                <div className="text-xs font-bold text-[#F16A1B] font-mono">TODAY &amp; BEYOND</div>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Pan-India Turnkey</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Executing complete design-build PEB contracts across aerospace, heavy steel processing, logistics warehouses, and grand event pavilions.
                 </p>
@@ -201,20 +205,20 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               
               <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 space-y-4">
-                <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center">
+                <div className="w-12 h-12 rounded-xl bg-[#0E3B2D]/10 text-[#0E3B2D] flex items-center justify-center">
                   <Eye className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#0f2b48] font-['Barlow'] uppercase">Our Vision</h3>
+                <h3 className="text-2xl font-bold text-[#0E3B2D] font-['Barlow'] uppercase">Our Vision</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   To be India&apos;s most dependable, safety-driven, and structurally robust Pre-Engineered Building partner — setting the benchmark for rapid execution, column-free clear spans, and industrial engineering excellence.
                 </p>
               </div>
 
               <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 space-y-4">
-                <div className="w-12 h-12 rounded-xl bg-[#0f2b48] text-white flex items-center justify-center">
+                <div className="w-12 h-12 rounded-xl bg-[#0E3B2D] text-white flex items-center justify-center">
                   <Target className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#0f2b48] font-['Barlow'] uppercase">Our Mission</h3>
+                <h3 className="text-2xl font-bold text-[#0E3B2D] font-['Barlow'] uppercase">Our Mission</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   To empower our industrial and commercial clients by delivering turnkey structures on time, with automated fabrication quality from our Shadnagar plant, strict IS 800 standards, and zero-compromise site safety.
                 </p>
@@ -228,40 +232,40 @@ export default function AboutPage() {
         <section className="py-16 bg-slate-50 border-t border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-xl mx-auto mb-12 space-y-2">
-              <span className="text-blue-700 font-bold uppercase tracking-wider text-xs bg-blue-100 px-3 py-1 rounded-full">
+              <span className="text-[#0E3B2D] font-bold uppercase tracking-wider text-xs bg-[#0E3B2D]/10 px-3 py-1 rounded-full">
                 Engineering Discipline
               </span>
-              <h3 className="text-2xl sm:text-3xl font-bold text-[#0f2b48] font-['Barlow'] uppercase">
+              <h3 className="text-2xl sm:text-3xl font-bold text-[#0E3B2D] font-['Barlow'] uppercase">
                 How We Deliver Value
               </h3>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-lg bg-[#0E3B2D]/8 text-[#0E3B2D] flex items-center justify-center font-bold">
                   <Compass className="w-5 h-5" />
                 </div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Tekla 3D Detailing</h4>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Tekla 3D Detailing</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Accurate connection geometry, zero site bolt clashes, and streamlined steel fabrication drawings modeled before raw steel is cut.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-lg bg-[#0E3B2D]/8 text-[#0E3B2D] flex items-center justify-center font-bold">
                   <Factory className="w-5 h-5" />
                 </div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Automated SAW Lines</h4>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Automated SAW Lines</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Submerged arc welding with deep weld penetration on Grade E350 steel plates, inspected through rigorous ultrasonic testing.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-lg bg-[#0E3B2D]/8 text-[#0E3B2D] flex items-center justify-center font-bold">
                   <Wrench className="w-5 h-5" />
                 </div>
-                <h4 className="text-lg font-bold text-[#0f2b48] font-['Barlow']">Turnkey Safe Erection</h4>
+                <h4 className="text-lg font-bold text-[#0E3B2D] font-['Barlow']">Turnkey Safe Erection</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Certified heavy mobile cranes, torque-tested high-tensile bolting, and strict zero-accident occupational safety protocols on every site.
                 </p>
@@ -277,7 +281,7 @@ export default function AboutPage() {
         <ClientsSection />
 
         {/* Callout */}
-        <section className="py-14 bg-[#0f2b48] text-white text-center">
+        <section className="py-14 bg-[#0E3B2D] text-white text-center">
           <div className="max-w-3xl mx-auto px-4 space-y-4">
             <h3 className="text-2xl sm:text-3xl font-bold font-['Barlow'] uppercase">
               Let&apos;s Collaborate on Your Next Landmark Steel Project
@@ -289,7 +293,7 @@ export default function AboutPage() {
               <button
                 type="button"
                 onClick={() => setIsQuoteOpen(true)}
-                className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-7 py-3 rounded-lg text-sm transition-all cursor-pointer border-none"
+                className="bg-[#F16A1B] hover:bg-[#D9580F] text-white font-bold px-7 py-3 rounded-lg text-sm transition-all cursor-pointer border-none"
               >
                 Get In Touch
               </button>

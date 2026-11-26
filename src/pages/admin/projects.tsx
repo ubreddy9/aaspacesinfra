@@ -178,7 +178,7 @@ export default function AdminProjectsPage() {
       experience: "5+ Years",
       email: "",
       photo: "",
-      accent: "#0f2b48",
+      accent: "#0E3B2D",
     });
     setTeamPhotoPreview("");
     setTeamDrawerOpen(true);
@@ -239,7 +239,7 @@ export default function AdminProjectsPage() {
         experience: editingTeamMember.experience || "1+ Years",
         email: editingTeamMember.email || "info@aaspacesinfra.com",
         photo: finalPhoto,
-        accent: "#0f2b48",
+        accent: "#0E3B2D",
       });
       toast(`Added ${editingTeamMember.name} to cloud!`);
     } else {
@@ -476,7 +476,7 @@ export default function AdminProjectsPage() {
                 display: "flex", alignItems: "center", gap: 6,
                 padding: "6px 14px", borderRadius: 6,
                 border: "none", cursor: "pointer", fontSize: 13, fontWeight: 700,
-                background: activeTab === "projects" ? "hsl(28 95% 52%)" : "transparent",
+                background: activeTab === "projects" ? "#F16A1B" : "transparent",
                 color: activeTab === "projects" ? "#fff" : "hsl(215 20% 70%)",
                 transition: "all 0.2s",
               }}
@@ -489,7 +489,7 @@ export default function AdminProjectsPage() {
                 display: "flex", alignItems: "center", gap: 6,
                 padding: "6px 14px", borderRadius: 6,
                 border: "none", cursor: "pointer", fontSize: 13, fontWeight: 700,
-                background: activeTab === "team" ? "hsl(28 95% 52%)" : "transparent",
+                background: activeTab === "team" ? "#F16A1B" : "transparent",
                 color: activeTab === "team" ? "#fff" : "hsl(215 20% 70%)",
                 transition: "all 0.2s",
               }}
@@ -509,7 +509,7 @@ export default function AdminProjectsPage() {
             style={{
               display: "flex", alignItems: "center", gap: 7,
               padding: "9px 16px", borderRadius: 8,
-              background: activeTab === "projects" ? "hsl(28 95% 52%)" : "hsl(215 35% 16%)",
+              background: activeTab === "projects" ? "#F16A1B" : "hsl(215 35% 16%)",
               border: activeTab === "projects" ? "none" : "1px solid hsl(215 35% 24%)",
               color: "#fff", fontSize: 13, fontWeight: 700, cursor: "pointer",
             }}
@@ -525,7 +525,7 @@ export default function AdminProjectsPage() {
             style={{
               display: "flex", alignItems: "center", gap: 7,
               padding: "9px 16px", borderRadius: 8,
-              background: activeTab === "team" ? "hsl(28 95% 52%)" : "hsl(215 35% 16%)",
+              background: activeTab === "team" ? "#F16A1B" : "hsl(215 35% 16%)",
               border: activeTab === "team" ? "none" : "1px solid hsl(215 35% 24%)",
               color: "#fff", fontSize: 13, fontWeight: 700, cursor: "pointer",
             }}
@@ -577,7 +577,7 @@ export default function AdminProjectsPage() {
                 </span>
                 <button
                   onClick={openAddTeam}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 16px", borderRadius: 8, background: "hsl(28 95% 52%)", border: "none", color: "#fff", fontSize: 12.5, fontWeight: 700, cursor: "pointer" }}
+                  style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 16px", borderRadius: 8, background: "#F16A1B", border: "none", color: "#fff", fontSize: 12.5, fontWeight: 700, cursor: "pointer" }}
                 >
                   <Plus size={14} /> Add Member
                 </button>
@@ -624,7 +624,7 @@ export default function AdminProjectsPage() {
                         {member.name}
                       </h3>
                       <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 12 }}>
-                        <span style={{ fontSize: 12, fontWeight: 700, color: "hsl(28 95% 58%)", textTransform: "uppercase" }}>
+                        <span style={{ fontSize: 12, fontWeight: 700, color: "#F16A1B", textTransform: "uppercase" }}>
                           {member.role}
                         </span>
                         {member.qualification && (
@@ -645,7 +645,7 @@ export default function AdminProjectsPage() {
                           flex: 1,
                           display: "flex", alignItems: "center", justifyContent: "center", gap: 8,
                           padding: "11px 16px", borderRadius: 10,
-                          background: "hsl(28 95% 52%)", border: "none", color: "#fff",
+                          background: "#F16A1B", border: "none", color: "#fff",
                           fontSize: 13, fontWeight: 700, cursor: "pointer",
                         }}
                       >
@@ -686,7 +686,7 @@ export default function AdminProjectsPage() {
                   textAlign: "center",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = "hsl(28 95% 52%)";
+                  e.currentTarget.style.borderColor = "#F16A1B";
                   e.currentTarget.style.background = "hsl(215 35% 12%)";
                 }}
                 onMouseLeave={(e) => {
@@ -695,7 +695,7 @@ export default function AdminProjectsPage() {
                 }}
               >
                 <div style={{ width: 56, height: 56, borderRadius: "50%", background: "hsl(28 95% 52% / 0.15)", border: "1px solid hsl(28 95% 52% / 0.3)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 14 }}>
-                  <Plus size={26} color="hsl(28 95% 58%)" />
+                  <Plus size={26} color="#F16A1B" />
                 </div>
                 <h4 style={{ fontSize: 16, fontWeight: 700, color: "#fff", margin: "0 0 6px" }}>Add New Team Member</h4>
                 <p style={{ fontSize: 12.5, color: "hsl(215 20% 55%)", margin: 0, maxWidth: 220 }}>
@@ -714,7 +714,7 @@ export default function AdminProjectsPage() {
           ) : projects.length === 0 ? (
             <div style={{ textAlign: "center", padding: 80, borderRadius: 16, border: "1px dashed hsl(215 35% 20%)" }}>
               <p style={{ color: "hsl(215 25% 45%)", marginBottom: 20 }}>No projects yet. Click "Seed Defaults" to load the 5 built-in projects, or add your own.</p>
-              <button onClick={handleSeed} style={{ padding: "10px 24px", borderRadius: 9, background: "hsl(28 95% 52%)", border: "none", color: "#fff", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>
+              <button onClick={handleSeed} style={{ padding: "10px 24px", borderRadius: 9, background: "#F16A1B", border: "none", color: "#fff", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>
                 Seed Default Projects
               </button>
             </div>
@@ -747,7 +747,7 @@ export default function AdminProjectsPage() {
                   <div>
                     <p style={{ fontSize: 13.5, fontWeight: 600, color: "#fff", marginBottom: 2 }}>{p.title}</p>
                     <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
-                      <span style={{ fontSize: 11, color: "hsl(28 95% 58%)", fontWeight: 700 }}>{p.code}</span>
+                      <span style={{ fontSize: 11, color: "#F16A1B", fontWeight: 700 }}>{p.code}</span>
                       {p.is_default && (
                         <span style={{ fontSize: 9.5, fontWeight: 700, padding: "1px 7px", borderRadius: 4, background: "hsl(215 72% 18% / 0.6)", border: "1px solid hsl(215 50% 35%)", color: "hsl(215 60% 65%)" }}>DEFAULT</span>
                       )}
@@ -821,7 +821,7 @@ export default function AdminProjectsPage() {
                   <div
                     onClick={() => fileRef.current?.click()}
                     style={{ width: "100%", height: 160, borderRadius: 10, border: "2px dashed hsl(215 35% 24%)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", cursor: "pointer", overflow: "hidden", position: "relative", background: imagePreview ? "transparent" : "hsl(215 35% 13%)", transition: "border-color 0.2s" }}
-                    onMouseEnter={(e) => (e.currentTarget.style.borderColor = "hsl(28 95% 52%)")}
+                    onMouseEnter={(e) => (e.currentTarget.style.borderColor = "#F16A1B")}
                     onMouseLeave={(e) => (e.currentTarget.style.borderColor = "hsl(215 35% 24%)")}
                   >
                     {imagePreview ? (
@@ -860,7 +860,7 @@ export default function AdminProjectsPage() {
                   {/* Upload progress */}
                   {uploadPct > 0 && uploadPct < 100 && (
                     <div style={{ marginTop: 8, height: 4, borderRadius: 999, background: "hsl(215 35% 18%)", overflow: "hidden" }}>
-                      <div style={{ height: "100%", width: `${uploadPct}%`, background: "linear-gradient(90deg, hsl(215 72% 45%), hsl(28 95% 52%))", borderRadius: 999, transition: "width 0.3s" }} />
+                      <div style={{ height: "100%", width: `${uploadPct}%`, background: "linear-gradient(90deg, hsl(215 72% 45%), #F16A1B)", borderRadius: 999, transition: "width 0.3s" }} />
                     </div>
                   )}
                 </div>
@@ -920,7 +920,7 @@ export default function AdminProjectsPage() {
                               position: "relative",
                               borderRadius: 8,
                               overflow: "hidden",
-                              border: isCover ? "2px solid hsl(28 95% 52%)" : "1px solid hsl(215 35% 24%)",
+                              border: isCover ? "2px solid #F16A1B" : "1px solid hsl(215 35% 24%)",
                               background: "hsl(215 35% 15%)",
                               boxShadow: isCover ? "0 0 12px hsl(28 95% 52% / 0.3)" : "none",
                             }}
@@ -937,7 +937,7 @@ export default function AdminProjectsPage() {
                                     position: "absolute",
                                     top: 4,
                                     left: 4,
-                                    background: "hsl(28 95% 52%)",
+                                    background: "#F16A1B",
                                     color: "#fff",
                                     fontSize: 9.5,
                                     fontWeight: 800,
@@ -1124,7 +1124,7 @@ export default function AdminProjectsPage() {
                 <button
                   onClick={handleSave}
                   disabled={saving}
-                  style={{ width: "100%", padding: "13px", borderRadius: 10, background: saving ? "hsl(28 80% 40%)" : "hsl(28 95% 52%)", border: "none", color: "#fff", fontSize: 14, fontWeight: 700, cursor: saving ? "not-allowed" : "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: 8, transition: "background 0.2s" }}
+                  style={{ width: "100%", padding: "13px", borderRadius: 10, background: saving ? "#D9580F" : "#F16A1B", border: "none", color: "#fff", fontSize: 14, fontWeight: 700, cursor: saving ? "not-allowed" : "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: 8, transition: "background 0.2s" }}
                 >
                   {saving ? (
                     <><Loader2 size={16} style={{ animation: "spin 1s linear infinite" }} /> {uploadPct > 0 ? `Uploading ${uploadPct}%...` : "Saving..."}</>
@@ -1203,7 +1203,7 @@ export default function AdminProjectsPage() {
                   <p
                     style={{
                       fontSize: 12,
-                      color: "hsl(28 95% 58%)",
+                      color: "#F16A1B",
                       margin: "3px 0 0",
                       fontWeight: 600,
                     }}
@@ -1258,7 +1258,7 @@ export default function AdminProjectsPage() {
                       transition: "border-color 0.2s",
                     }}
                     onMouseEnter={(e) =>
-                      (e.currentTarget.style.borderColor = "hsl(28 95% 52%)")
+                      (e.currentTarget.style.borderColor = "#F16A1B")
                     }
                     onMouseLeave={(e) =>
                       (e.currentTarget.style.borderColor = "hsl(215 35% 24%)")
@@ -1455,7 +1455,7 @@ export default function AdminProjectsPage() {
                     flex: 2,
                     padding: "11px",
                     borderRadius: 8,
-                    background: "hsl(28 95% 52%)",
+                    background: "#F16A1B",
                     border: "none",
                     color: "#fff",
                     fontSize: 14,

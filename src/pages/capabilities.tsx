@@ -141,17 +141,21 @@ export default function CapabilitiesPage() {
 
       <main className="w-full bg-white text-slate-800 font-sans">
         
-        {/* Simple Clean Banner (Exact PebSol Style) */}
-        <section className="bg-slate-50 border-b border-slate-200 py-16 text-center">
-          <div className="max-w-4xl mx-auto px-4 space-y-3">
-            <span className="text-blue-700 font-bold uppercase tracking-wider text-xs bg-blue-100 px-3 py-1 rounded-full">
+        {/* Page Hero Banner — Trionn-quality */}
+        <section className="relative bg-[#0A2A1F] py-24 text-white overflow-hidden">
+          <div className="absolute inset-0 opacity-[0.04]"
+            style={{ backgroundImage: 'repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }} />
+          <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#F16A1B] via-[#F16A1B]/60 to-transparent" />
+          <div className="max-w-4xl mx-auto px-6 sm:px-8 text-center space-y-5 relative z-10">
+            <span className="text-[#F16A1B] text-[11px] font-black uppercase tracking-[0.3em]">
               Automated Plant &amp; Engineering
             </span>
-            <h1 className="text-3xl sm:text-5xl font-black font-['Barlow'] uppercase text-[#0f2b48] tracking-tight">
+            <h1 className="font-['Barlow'] font-black text-white uppercase leading-tight tracking-tight"
+              style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
               Capabilities &amp; Shadnagar Plant
             </h1>
-            <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              PEB- Engineered to strength. End-to-end Pre-Engineered Building solutions from 3D Tekla detailing to automated factory fabrication and on-site erection.
+            <p className="text-slate-300 text-base max-w-2xl mx-auto leading-relaxed">
+              PEB – Engineered for Strength. End-to-end Pre-Engineered Building solutions from 3D Tekla detailing to automated factory fabrication and on-site erection.
             </p>
           </div>
         </section>
@@ -173,13 +177,13 @@ export default function CapabilitiesPage() {
                   {/* Text Column */}
                   <div className={`space-y-6 ${isEven ? "" : "lg:col-start-2"}`}>
                     <div className="space-y-2">
-                      <span className="text-xs font-bold text-blue-700 uppercase tracking-wider bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
+                      <span className="text-xs font-bold text-[#0E3B2D] uppercase tracking-wider bg-[#0E3B2D]/8 border border-[#0E3B2D]/15 px-3 py-1 rounded-full">
                         Capability #{index + 1}
                       </span>
-                      <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0f2b48] font-['Barlow'] uppercase pt-1">
+                      <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0E3B2D] font-['Barlow'] uppercase pt-1">
                         {service.title}
                       </h2>
-                      <p className="text-sm font-semibold text-blue-700">
+                      <p className="text-sm font-semibold text-[#0E3B2D]">
                         {service.subtitle}
                       </p>
                     </div>
@@ -196,7 +200,7 @@ export default function CapabilitiesPage() {
                       <ul className="space-y-2">
                         {service.specs.map((spec, i) => (
                           <li key={i} className="flex items-start space-x-2 text-xs sm:text-sm text-slate-700">
-                            <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-4 h-4 text-[#F16A1B] shrink-0 mt-0.5" />
                             <span>{spec}</span>
                           </li>
                         ))}
@@ -224,7 +228,7 @@ export default function CapabilitiesPage() {
                       <button
                         type="button"
                         onClick={() => setIsQuoteOpen(true)}
-                        className="bg-[#0f2b48] hover:bg-[#1a3d66] text-white font-bold px-6 py-3 rounded-lg text-sm transition-all inline-flex items-center space-x-2 cursor-pointer border-none"
+                        className="bg-[#0E3B2D] hover:bg-[#14533F] text-white font-bold px-6 py-3 rounded-lg text-sm transition-all inline-flex items-center space-x-2 cursor-pointer border-none"
                       >
                         <span>Request Technical Proposal</span>
                         <ArrowRight className="w-4 h-4" />
@@ -253,10 +257,10 @@ export default function CapabilitiesPage() {
         {/* Engineering Rigor Callout */}
         <section className="py-16 bg-slate-50 border-t border-slate-200">
           <div className="max-w-5xl mx-auto px-4 text-center space-y-6">
-            <span className="text-blue-700 font-bold uppercase tracking-widest text-xs">
+            <span className="text-[#0E3B2D] font-bold uppercase tracking-widest text-xs">
               Quality Assurance
             </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0f2b48] font-['Barlow'] uppercase">
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0E3B2D] font-['Barlow'] uppercase">
               100% In-House Quality Control &amp; Ultrasonic Inspection
             </h3>
             <p className="text-slate-600 text-sm max-w-2xl mx-auto leading-relaxed">
@@ -264,23 +268,23 @@ export default function CapabilitiesPage() {
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-700 pt-2">
               <span className="bg-white px-4 py-2 rounded-lg border border-slate-200 shadow-sm flex items-center gap-1.5">
-                <Check className="w-4 h-4 text-blue-600" /> IS 800:2007 Compliant
+                <Check className="w-4 h-4 text-[#F16A1B]" /> IS 800:2007 Compliant
               </span>
               <span className="bg-white px-4 py-2 rounded-lg border border-slate-200 shadow-sm flex items-center gap-1.5">
-                <Check className="w-4 h-4 text-blue-600" /> MBMA Design Guidelines
+                <Check className="w-4 h-4 text-[#F16A1B]" /> MBMA Design Guidelines
               </span>
               <span className="bg-white px-4 py-2 rounded-lg border border-slate-200 shadow-sm flex items-center gap-1.5">
-                <Check className="w-4 h-4 text-blue-600" /> Grade E350 High-Tensile Steel
+                <Check className="w-4 h-4 text-[#F16A1B]" /> Grade E350 High-Tensile Steel
               </span>
               <span className="bg-white px-4 py-2 rounded-lg border border-slate-200 shadow-sm flex items-center gap-1.5">
-                <Check className="w-4 h-4 text-blue-600" /> ISO 9001:2015 Certified
+                <Check className="w-4 h-4 text-[#F16A1B]" /> ISO 9001:2015 Certified
               </span>
             </div>
           </div>
         </section>
 
         {/* Bottom CTA */}
-        <section className="py-14 bg-[#0f2b48] text-white text-center">
+        <section className="py-14 bg-[#0E3B2D] text-white text-center">
           <div className="max-w-3xl mx-auto px-4 space-y-4">
             <h3 className="text-2xl sm:text-3xl font-bold font-['Barlow'] uppercase">
               Need a Custom PEB Structure Engineered?
@@ -292,7 +296,7 @@ export default function CapabilitiesPage() {
               <button
                 type="button"
                 onClick={() => setIsQuoteOpen(true)}
-                className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-7 py-3 rounded-lg text-sm transition-all cursor-pointer border-none"
+                className="bg-[#F16A1B] hover:bg-[#D9580F] text-white font-bold px-7 py-3 rounded-lg text-sm transition-all cursor-pointer border-none"
               >
                 Get In Touch
               </button>

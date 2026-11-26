@@ -28,18 +28,18 @@ export default function TeamSection({ className = "", bgLight = true }: TeamSect
   }, []);
 
   return (
-    <section className={`py-20 ${bgLight ? "bg-[#f8fafc]" : "bg-white"} ${className}`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section className={`py-28 ${bgLight ? "bg-white" : "bg-[#F6F9F7]"} ${className}`}>
+      <div className="max-w-7xl mx-auto px-6 sm:px-8">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-900 text-xs font-bold uppercase tracking-wider mb-3">
-            <ShieldCheck className="w-3.5 h-3.5 text-blue-700" />
+          <span className="text-[#F16A1B] text-[11px] font-black uppercase tracking-[0.2em] mb-4 block">
             Executive Leadership
-          </div>
-          <h2 className="text-3xl md:text-4xl font-heading font-extrabold text-[#0f2b48] tracking-tight mb-4">
+          </span>
+          <h2 className="font-['Barlow'] font-black text-[#0E3B2D] uppercase leading-tight mb-4"
+            style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}>
             Meet Our Leadership Team
           </h2>
-          <p className="text-slate-600 text-sm md:text-base leading-relaxed">
+          <p className="text-slate-500 text-sm leading-relaxed">
             The structural engineering expertise, precision fabrication QA, and trusted turnkey execution behind every AA Spaces pre-engineered building.
           </p>
         </div>
@@ -72,7 +72,7 @@ export default function TeamSection({ className = "", bgLight = true }: TeamSect
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity" />
 
                 {/* Experience Pill */}
-                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-[#0f2b48] shadow-sm flex items-center gap-1.5 border border-slate-100">
+                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-[#0E3B2D] shadow-sm flex items-center gap-1.5 border border-slate-100">
                   <Briefcase className="w-3 h-3 text-amber-500" />
                   {member.experience}
                 </div>
@@ -106,7 +106,7 @@ export default function TeamSection({ className = "", bgLight = true }: TeamSect
 
                 <a
                   href={`mailto:${member.email}`}
-                  className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-[#0f2b48] text-slate-700 hover:text-white border border-slate-200 hover:border-[#0f2b48] transition-all text-xs font-bold tracking-wide group/btn"
+                  className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-[#0E3B2D] text-slate-700 hover:text-white border border-slate-200 hover:border-[#0E3B2D] transition-all text-xs font-bold tracking-wide group/btn"
                 >
                   <Mail className="w-3.5 h-3.5 text-slate-500 group-hover/btn:text-white transition-colors" />
                   {member.email}

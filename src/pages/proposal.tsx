@@ -57,7 +57,7 @@ export default function ProposalPage() {
       </Helmet>
       <main className="font-sans text-slate-800 bg-[#f8fafc]">
         {/* Hero Section */}
-        <section className="relative bg-[#0f2b48] py-20 overflow-hidden text-white border-b border-[#1a3d66]">
+        <section className="relative bg-[#0E3B2D] py-20 overflow-hidden text-white border-b border-[#1a3d66]">
           <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="max-w-3xl">
@@ -78,8 +78,8 @@ export default function ProposalPage() {
         <section className="relative -mt-8 z-20 max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 flex items-start gap-4">
-              <div className="w-12 h-12 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center shrink-0 text-[#0f2b48]">
-                <MapPin className="w-6 h-6 text-[#0f2b48]" />
+              <div className="w-12 h-12 rounded-lg bg-[#0E3B2D]/8 border border-blue-100 flex items-center justify-center shrink-0 text-[#0E3B2D]">
+                <MapPin className="w-6 h-6 text-[#0E3B2D]" />
               </div>
               <div>
                 <h4 className="font-heading font-bold text-slate-900 text-base">Corporate Office</h4>
@@ -111,12 +111,12 @@ export default function ProposalPage() {
               <div>
                 <h4 className="font-heading font-bold text-slate-900 text-base">Direct Phone & Email</h4>
                 <p className="text-xs text-slate-700 mt-1 font-medium">
-                  <a href="tel:+919542445555" className="hover:text-blue-600 transition-colors">+91 95424 45555</a>
+                  <a href="tel:+919542445555" className="hover:text-[#F16A1B] transition-colors">+91 95424 45555</a>
                   <span className="mx-1 text-slate-400">/</span>
-                  <a href="tel:+919849028657" className="hover:text-blue-600 transition-colors">+91 98490 28657</a>
+                  <a href="tel:+919849028657" className="hover:text-[#F16A1B] transition-colors">+91 98490 28657</a>
                 </p>
                 <p className="text-xs text-slate-600 mt-1">
-                  <a href="mailto:info@aaspacesinfra.com" className="hover:text-blue-600 transition-colors">info@aaspacesinfra.com</a>
+                  <a href="mailto:info@aaspacesinfra.com" className="hover:text-[#F16A1B] transition-colors">info@aaspacesinfra.com</a>
                 </p>
               </div>
             </div>
@@ -155,8 +155,8 @@ export default function ProposalPage() {
                       const Icon = item.icon;
                       return (
                         <div key={item.title} className="flex gap-4">
-                          <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center shrink-0 text-[#0f2b48]">
-                            <Icon className="w-5 h-5 text-[#0f2b48]" />
+                          <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center shrink-0 text-[#0E3B2D]">
+                            <Icon className="w-5 h-5 text-[#0E3B2D]" />
                           </div>
                           <div>
                             <h4 className="font-heading font-bold text-slate-900 text-sm">{item.title}</h4>
@@ -172,7 +172,7 @@ export default function ProposalPage() {
                 </motion.div>
 
                 {/* Factory Assurance Badge */}
-                <div className="bg-[#0f2b48] text-white rounded-2xl p-6 shadow-md border border-[#1a3d66] flex items-center gap-4">
+                <div className="bg-[#0E3B2D] text-white rounded-2xl p-6 shadow-md border border-[#1a3d66] flex items-center gap-4">
                   <ShieldCheck className="w-10 h-10 text-amber-400 shrink-0" />
                   <div>
                     <h5 className="font-heading font-bold text-white text-sm">Shadnagar Plant QA Guaranteed</h5>
