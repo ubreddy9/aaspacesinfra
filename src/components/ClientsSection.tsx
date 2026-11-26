@@ -1,16 +1,15 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { 
-  Building2, 
-  CheckCircle2, 
-  Quote, 
-  Star, 
-  ChevronLeft, 
-  ChevronRight, 
-  MapPin, 
+import {
+  CheckCircle2,
+  Star,
+  ChevronLeft,
+  ChevronRight,
+  MapPin,
   ArrowUpRight,
   ShieldCheck,
-  Award
+  Award,
+  Quote
 } from 'lucide-react';
 
 export interface ClientData {
@@ -123,142 +122,59 @@ export const CLIENTS_DATA: ClientData[] = [
 
 export default function ClientsSection({ onOpenQuote }: { onOpenQuote?: () => void }) {
   const [activeIdx, setActiveIdx] = useState(0);
-
   const activeClient = CLIENTS_DATA[activeIdx];
 
   return (
-    <section style={{ background: "hsl(194 65% 10%)", padding: "88px 0", position: "relative", overflow: "hidden" }}>
-      {/* Subtle ambient lighting */}
-      <div
+    <section className="relative overflow-hidden py-28" style={{ background: 'linear-gradient(160deg, #0A2A1F 0%, #0E3B2D 60%, #0A2A1F 100%)' }}>
+      {/* CAD grid overlay */}
+      <div className="absolute inset-0 opacity-[0.035] pointer-events-none"
         style={{
-          position: "absolute",
-          top: "20%",
-          left: "50%",
-          transform: "translateX(-50%)",
-          width: 700,
-          height: 450,
-          borderRadius: "50%",
-          background: "radial-gradient(circle, hsl(42 54% 74% / 0.08) 0%, hsl(179 38% 75% / 0.03) 40%, transparent 70%)",
-          pointerEvents: "none",
+          backgroundImage: 'linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)',
+          backgroundSize: '48px 48px'
         }}
       />
-      <div className="steel-grid" style={{ position: "absolute", inset: 0, opacity: 0.12, pointerEvents: "none" }} />
+      {/* Orange accent line */}
+      <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#F16A1B] via-[#F16A1B]/60 to-transparent" />
 
-      <div className="site-container" style={{ position: "relative", zIndex: 1 }}>
-        {/* Header */}
-        <div style={{ textAlign: "center", maxWidth: 760, margin: "0 auto 56px" }}>
-          <span
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 7,
-              padding: "5px 16px",
-              borderRadius: 999,
-              background: "hsl(42 54% 74% / 0.14)",
-              border: "1px solid hsl(42 54% 74% / 0.35)",
-              fontSize: 11,
-              fontWeight: 700,
-              letterSpacing: "0.14em",
-              textTransform: "uppercase",
-              color: "hsl(42 54% 74%)",
-              fontFamily: '"Space Grotesk", sans-serif',
-              marginBottom: 16,
-            }}
-          >
-            <Award size={13} color="hsl(42 54% 74%)" /> Enterprise Trust & Performance
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
+
+        {/* Section Header */}
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <span className="text-[#F16A1B] text-[11px] font-black uppercase tracking-[0.2em] mb-4 block">
+            Enterprise Trust & Performance
           </span>
-          <h2
-            style={{
-              fontFamily: '"Sora", sans-serif',
-              fontWeight: 800,
-              fontSize: "clamp(2rem, 3.8vw, 3.2rem)",
-              color: "#fff",
-              letterSpacing: "-0.03em",
-              lineHeight: 1.1,
-              marginBottom: 16,
-            }}
-          >
-            Trusted by India’s Leading Industrial & Commercial Brands
+          <h2 className="font-['Barlow'] font-black text-white uppercase leading-tight mb-4"
+            style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}>
+            Trusted by India's<br />Leading Brands
           </h2>
-          <p style={{ fontSize: 15, lineHeight: 1.75, color: "hsl(180 20% 75%)", margin: "0 auto" }}>
-            From high-tolerance aerospace manufacturing to fast-track commercial hypermarkets, AA Spaces delivers heavy-duty structural steel excellence on time and within budget.
+          <p className="text-slate-400 text-sm leading-relaxed">
+            From aerospace manufacturing to fast-track commercial hypermarkets — AA Spaces delivers structural steel excellence on time and within budget.
           </p>
         </div>
 
-        {/* Client Logos Strip */}
-        <div
-          style={{
-            background: "hsl(194 60% 13% / 0.9)",
-            border: "1px solid hsl(179 38% 75% / 0.2)",
-            borderRadius: 18,
-            padding: "24px 28px",
-            marginBottom: 48,
-            backdropFilter: "blur(12px)",
-          }}
-        >
-          <div
-            style={{
-              display: "flex",
-              flexWrap: "wrap",
-              alignItems: "center",
-              justifyContent: "space-around",
-              gap: 24,
-            }}
-          >
+        {/* Client Selector Strip */}
+        <div className="bg-white/[0.04] border border-white/10 rounded-2xl p-5 mb-10 backdrop-blur-sm">
+          <div className="flex flex-wrap items-center justify-around gap-3">
             {CLIENTS_DATA.map((client, idx) => (
               <button
                 key={client.id}
                 type="button"
                 onClick={() => setActiveIdx(idx)}
+                className="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-all duration-250 cursor-pointer border"
                 style={{
-                  background: activeIdx === idx ? "hsl(42 54% 74% / 0.15)" : "transparent",
-                  border: activeIdx === idx ? "1px solid hsl(42 54% 74% / 0.5)" : "1px solid transparent",
-                  borderRadius: 12,
-                  padding: "10px 18px",
-                  cursor: "pointer",
-                  transition: "all 0.25s",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: 12,
-                  opacity: activeIdx === idx ? 1 : 0.65,
+                  background: activeIdx === idx ? 'rgba(241,106,27,0.15)' : 'transparent',
+                  borderColor: activeIdx === idx ? 'rgba(241,106,27,0.5)' : 'transparent',
+                  opacity: activeIdx === idx ? 1 : 0.6
                 }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.opacity = "1";
-                  e.currentTarget.style.transform = "translateY(-2px)";
-                }}
-                onMouseLeave={(e) => {
-                  if (activeIdx !== idx) e.currentTarget.style.opacity = "0.65";
-                  e.currentTarget.style.transform = "translateY(0)";
-                }}
+                onMouseEnter={e => { if (activeIdx !== idx) (e.currentTarget as HTMLButtonElement).style.opacity = '1'; }}
+                onMouseLeave={e => { if (activeIdx !== idx) (e.currentTarget as HTMLButtonElement).style.opacity = '0.6'; }}
               >
-                <div
-                  style={{
-                    width: 38,
-                    height: 38,
-                    borderRadius: 8,
-                    background: "#fff",
-                    padding: 4,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    boxShadow: "0 2px 8px hsl(0 0% 0% / 0.25)",
-                    overflow: "hidden",
-                    flexShrink: 0,
-                  }}
-                >
-                  <img
-                    src={client.logo}
-                    alt={client.name}
-                    style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
-                  />
+                <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center shrink-0 shadow-md overflow-hidden">
+                  <img src={client.logo} alt={client.name} className="w-full h-full object-contain" />
                 </div>
-                <div style={{ textAlign: "left" }}>
-                  <p style={{ fontSize: 13, fontWeight: 700, color: "#fff", letterSpacing: "-0.01em" }}>
-                    {client.name}
-                  </p>
-                  <p style={{ fontSize: 11, color: "hsl(42 54% 74%)", fontWeight: 600 }}>
-                    {client.sector}
-                  </p>
+                <div className="text-left hidden sm:block">
+                  <p className="text-white text-[13px] font-bold leading-tight">{client.name}</p>
+                  <p className="text-[#F16A1B] text-[10px] font-semibold">{client.sector.split('&')[0].trim()}</p>
                 </div>
               </button>
             ))}
@@ -266,158 +182,95 @@ export default function ClientsSection({ onOpenQuote }: { onOpenQuote?: () => vo
         </div>
 
         {/* Featured Testimonial Card */}
-        <div
+        <motion.div
+          key={activeClient.id}
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+          className="relative rounded-2xl overflow-hidden border border-white/12 backdrop-blur-sm"
           style={{
-            background: "linear-gradient(135deg, hsl(194 65% 14%) 0%, hsl(194 60% 11%) 100%)",
-            border: "1px solid hsl(179 38% 75% / 0.22)",
-            borderRadius: 20,
-            padding: "clamp(24px, 5vw, 44px)",
-            boxShadow: "0 16px 48px hsl(194 70% 5% / 0.45)",
-            position: "relative",
-            overflow: "hidden",
+            background: 'linear-gradient(135deg, rgba(14,59,45,0.9) 0%, rgba(10,42,31,0.95) 100%)',
+            boxShadow: '0 24px 80px rgba(0,0,0,0.4)'
           }}
         >
-          <div
-            style={{
-              position: "absolute",
-              top: 0,
-              right: 0,
-              width: 340,
-              height: 340,
-              background: "radial-gradient(circle, hsl(42 54% 74% / 0.08) 0%, transparent 70%)",
-              pointerEvents: "none",
-            }}
+          {/* Radial glow */}
+          <div className="absolute top-0 right-0 w-72 h-72 rounded-full pointer-events-none"
+            style={{ background: 'radial-gradient(circle, rgba(241,106,27,0.08) 0%, transparent 70%)' }}
           />
 
-          <div className="responsive-grid-2" style={{ alignItems: "center" }}>
-            {/* Left: Testimonial Quote */}
-            <div>
-              <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 16 }}>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-stretch">
+            {/* Left: Testimonial */}
+            <div className="p-8 lg:p-10">
+              {/* Stars */}
+              <div className="flex items-center gap-1 mb-6">
                 {[...Array(activeClient.testimonial.rating)].map((_, i) => (
-                  <Star key={i} size={16} fill="hsl(42 54% 74%)" color="hsl(42 54% 74%)" />
+                  <Star key={i} className="w-4 h-4 text-[#F16A1B] fill-[#F16A1B]" />
                 ))}
-                <span style={{ fontSize: 12, fontWeight: 700, color: "hsl(42 54% 74%)", marginLeft: 6 }}>
-                  Verified Client Review
-                </span>
+                <span className="text-[11px] font-bold text-[#F16A1B] ml-2 uppercase tracking-wider">Verified Review</span>
               </div>
 
-              <div style={{ display: "flex", gap: 14, alignItems: "flex-start", marginBottom: 24 }}>
-                <Quote size={32} color="hsl(42 54% 74%)" style={{ flexShrink: 0, opacity: 0.8 }} />
-                <p
-                  style={{
-                    fontFamily: '"Sora", sans-serif',
-                    fontSize: "clamp(1.1rem, 2vw, 1.35rem)",
-                    lineHeight: 1.6,
-                    color: "#ffffff",
-                    fontWeight: 600,
-                    letterSpacing: "-0.01em",
-                  }}
-                >
+              <div className="flex gap-4 items-start mb-6">
+                <Quote className="w-8 h-8 text-[#F16A1B]/60 shrink-0 mt-1" />
+                <p className="text-white text-lg font-medium leading-relaxed italic">
                   &ldquo;{activeClient.testimonial.quote}&rdquo;
                 </p>
               </div>
 
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 16 }}>
+              <div className="flex items-center justify-between flex-wrap gap-4 pt-5 border-t border-white/10">
                 <div>
-                  <h4 style={{ fontSize: 16, fontWeight: 800, color: "hsl(42 54% 74%)", letterSpacing: "0.01em" }}>
-                    {activeClient.testimonial.author}
-                  </h4>
-                  <p style={{ fontSize: 13, color: "hsl(180 20% 75%)" }}>
-                    {activeClient.name} &bull; <MapPin size={12} style={{ display: "inline", verticalAlign: "middle" }} /> {activeClient.location}
+                  <p className="text-[#F16A1B] font-black text-sm uppercase tracking-wide">{activeClient.testimonial.author}</p>
+                  <p className="text-slate-400 text-xs mt-0.5 flex items-center gap-1">
+                    {activeClient.name}
+                    <span className="opacity-50">•</span>
+                    <MapPin className="w-3 h-3 text-[#F16A1B]" />
+                    {activeClient.location}
                   </p>
                 </div>
-
-                <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                <div className="flex items-center gap-2">
                   <button
                     type="button"
                     onClick={() => setActiveIdx((prev) => (prev - 1 + CLIENTS_DATA.length) % CLIENTS_DATA.length)}
-                    aria-label="Previous testimonial"
-                    style={{
-                      width: 38,
-                      height: 38,
-                      borderRadius: 10,
-                      background: "hsl(194 50% 20%)",
-                      border: "1px solid hsl(179 38% 75% / 0.3)",
-                      color: "#fff",
-                      cursor: "pointer",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      transition: "all 0.2s",
-                    }}
+                    aria-label="Previous"
+                    className="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#F16A1B] border border-white/15 text-white flex items-center justify-center transition-all duration-200 cursor-pointer"
                   >
-                    <ChevronLeft size={18} />
+                    <ChevronLeft className="w-5 h-5" />
                   </button>
                   <button
                     type="button"
                     onClick={() => setActiveIdx((prev) => (prev + 1) % CLIENTS_DATA.length)}
-                    aria-label="Next testimonial"
-                    style={{
-                      width: 38,
-                      height: 38,
-                      borderRadius: 10,
-                      background: "hsl(194 50% 20%)",
-                      border: "1px solid hsl(179 38% 75% / 0.3)",
-                      color: "#fff",
-                      cursor: "pointer",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      transition: "all 0.2s",
-                    }}
+                    aria-label="Next"
+                    className="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#F16A1B] border border-white/15 text-white flex items-center justify-center transition-all duration-200 cursor-pointer"
                   >
-                    <ChevronRight size={18} />
+                    <ChevronRight className="w-5 h-5" />
                   </button>
                 </div>
               </div>
             </div>
 
-            {/* Right: Structural Execution Highlight */}
-            <div
-              style={{
-                background: "hsl(194 60% 12% / 0.95)",
-                border: "1px solid hsl(179 38% 75% / 0.25)",
-                borderRadius: 16,
-                padding: "28px 26px",
-              }}
-            >
-              <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14 }}>
-                <div
-                  style={{
-                    width: 36,
-                    height: 36,
-                    borderRadius: 9,
-                    background: "hsl(42 54% 74% / 0.2)",
-                    border: "1px solid hsl(42 54% 74% / 0.4)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
-                >
-                  <ShieldCheck size={18} color="hsl(42 54% 74%)" />
+            {/* Right: Project details */}
+            <div className="bg-white/[0.04] border-l border-white/10 p-8 lg:p-10 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center gap-3 mb-5">
+                  <div className="w-10 h-10 rounded-xl bg-[#F16A1B]/15 border border-[#F16A1B]/30 flex items-center justify-center">
+                    <ShieldCheck className="w-5 h-5 text-[#F16A1B]" />
+                  </div>
+                  <div>
+                    <p className="text-[10px] font-black text-[#F16A1B] uppercase tracking-widest">Project Benchmark</p>
+                    <p className="text-white text-sm font-bold">{activeClient.project}</p>
+                  </div>
                 </div>
-                <div>
-                  <p style={{ fontSize: 10.5, fontWeight: 700, color: "hsl(42 54% 74%)", letterSpacing: "0.14em", textTransform: "uppercase" }}>
-                    Project Delivery Benchmark
-                  </p>
-                  <h4 style={{ fontSize: 15, fontWeight: 800, color: "#fff" }}>
-                    {activeClient.project}
-                  </h4>
-                </div>
-              </div>
 
-              <div style={{ borderTop: "1px solid hsl(179 38% 75% / 0.15)", paddingTop: 16, display: "flex", flexDirection: "column", gap: 10 }}>
-                <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "hsl(180 20% 88%)" }}>
-                  <CheckCircle2 size={15} color="hsl(42 54% 74%)" style={{ flexShrink: 0 }} />
-                  <span>Tekla 3D Detailing & Built-Up Submerged Arc Welding</span>
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "hsl(180 20% 88%)" }}>
-                  <CheckCircle2 size={15} color="hsl(42 54% 74%)" style={{ flexShrink: 0 }} />
-                  <span>100% In-House Shadnagar Plant Fabrication QA</span>
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "hsl(180 20% 88%)" }}>
-                  <CheckCircle2 size={15} color="hsl(42 54% 74%)" style={{ flexShrink: 0 }} />
-                  <span>Zero Incident On-Site Turnkey Erection</span>
+                <div className="space-y-3 mb-8">
+                  {[
+                    "Tekla 3D Detailing & Automated SAW Welding",
+                    "100% In-House Shadnagar Plant Fabrication QA",
+                    "Zero Incident On-Site Turnkey Erection"
+                  ].map((f, i) => (
+                    <div key={i} className="flex items-center gap-3 text-sm text-slate-300">
+                      <CheckCircle2 className="w-4 h-4 text-[#F16A1B] shrink-0" />
+                      <span>{f}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
 
@@ -425,39 +278,16 @@ export default function ClientsSection({ onOpenQuote }: { onOpenQuote?: () => vo
                 <button
                   type="button"
                   onClick={onOpenQuote}
-                  style={{
-                    marginTop: 20,
-                    width: "100%",
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    gap: 8,
-                    padding: "12px 20px",
-                    borderRadius: 9,
-                    background: "linear-gradient(135deg, hsl(42 54% 74%) 0%, hsl(42 50% 64%) 100%)",
-                    color: "hsl(194 65% 15%)",
-                    fontSize: 13.5,
-                    fontWeight: 700,
-                    cursor: "pointer",
-                    border: "none",
-                    boxShadow: "0 4px 18px hsl(42 54% 74% / 0.35)",
-                    transition: "all 0.2s",
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.transform = "translateY(-1px)";
-                    e.currentTarget.style.boxShadow = "0 6px 24px hsl(42 54% 74% / 0.5)";
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.transform = "translateY(0)";
-                    e.currentTarget.style.boxShadow = "0 4px 18px hsl(42 54% 74% / 0.35)";
-                  }}
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#F16A1B] hover:bg-[#D9580F] text-white font-bold text-sm transition-all duration-200 cursor-pointer border-none"
+                  style={{ boxShadow: '0 6px 24px rgba(241,106,27,0.3)' }}
                 >
-                  Request Similar Project Proposal <ArrowUpRight size={15} />
+                  <span>Request Similar Project Proposal</span>
+                  <ArrowUpRight className="w-4 h-4" />
                 </button>
               )}
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

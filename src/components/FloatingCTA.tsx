@@ -39,7 +39,7 @@ export default function FloatingCTA() {
           aria-label="Call AA Spaces"
           className="float-cta-btn"
           style={{
-            background: 'hsl(215 72% 18%)',
+            background: '#0E3B2D',
             color: '#fff',
           }}
           title={PHONE_NUMBER}
@@ -85,7 +85,7 @@ export default function FloatingCTA() {
             display: 'flex',
             alignItems: 'center',
             gap: 8,
-            background: 'hsl(var(--secondary) / 0.95)',
+            background: '#0A2A1F',
             backdropFilter: 'blur(12px)',
             color: '#fff',
             padding: '8px 16px',

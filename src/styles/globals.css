@@ -642,12 +642,31 @@ html { scroll-behavior: smooth; }
 }
 .count-reveal { animation: countUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
 
+/* ─── Marquee scroll ─────────────────────────────────────────── */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
 /* ─── Float card subtle entry ────────────────────────────────── */
 @keyframes floatIn {
   from { opacity: 0; transform: translate(20px, 20px); }
   to   { opacity: 1; transform: translate(0, 0); }
 }
 .float-card { animation: floatIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both; }
+
+/* ─── CAD Grid crosshair ─────────────────────────────────────── */
+.cad-crosshair {
+  position: relative;
+}
+.cad-crosshair::before,
+.cad-crosshair::after {
+  content: '';
+  position: absolute;
+  background: rgba(241,106,27,0.25);
+}
+.cad-crosshair::before { width: 1px; height: 20px; top: -10px; left: 50%; }
+.cad-crosshair::after  { width: 20px; height: 1px; left: calc(50% - 10px); top: 0; }
 
 /* ─── Responsive collapse ─────────────────────────────────────── */
 @media (max-width: 768px) {

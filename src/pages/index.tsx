@@ -330,6 +330,18 @@ export default function HomePage() {
             </div>
           </div>
 
+          {/* Spec badge — bottom right corner, trionn-style */}
+          <div
+            className="absolute bottom-10 right-8 z-20 hidden md:flex items-center gap-3 text-[10px] font-bold tracking-widest uppercase text-white/60 border border-white/15 px-3 py-2 rounded-lg backdrop-blur-sm"
+            style={{ background: 'rgba(255,255,255,0.05)' }}
+          >
+            <span>EST. 2009</span>
+            <span className="w-px h-3 bg-white/20" />
+            <span>ISO 9001:2015</span>
+            <span className="w-px h-3 bg-white/20" />
+            <span>Shadnagar, Telangana</span>
+          </div>
+
           {/* Slide Indicators — left column dots */}
           <div className="absolute right-8 top-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-3">
             {slides.map((_, idx) => (
@@ -357,6 +369,24 @@ export default function HomePage() {
             <div className="w-px h-10 bg-gradient-to-b from-white/60 to-transparent" />
           </div>
         </section>
+
+        {/* ═══════════════════════════════════════════════════════════
+            MARQUEE STRIP — Trionn-style kinetic band
+        ═══════════════════════════════════════════════════════════ */}
+        <div className="bg-[#F16A1B] overflow-hidden py-3 relative">
+          <div className="flex whitespace-nowrap" style={{ animation: 'marquee 28s linear infinite' }}>
+            {[...Array(3)].map((_, ri) => (
+              <span key={ri} className="inline-flex items-center gap-6 px-6 text-white text-[11px] font-black uppercase tracking-[0.18em] shrink-0">
+                {["PEB – Engineered for Strength", "Turnkey Steel Structures", "ISO 9001:2015 Certified", "Shadnagar Manufacturing Plant", "Design-Build Experts", "Clear Spans up to 60m", "48 Days Record Delivery"].map((t, i) => (
+                  <span key={i} className="inline-flex items-center gap-5">
+                    <span>{t}</span>
+                    <span className="opacity-50 text-base">·</span>
+                  </span>
+                ))}
+              </span>
+            ))}
+          </div>
+        </div>
 
         {/* ═══════════════════════════════════════════════════════════
             METRICS STRIP — Animated Counters
@@ -399,6 +429,14 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* ─── SHUTTER TRANSITION: dark → light ─────────────────────── */}
+        <div className="relative h-8 bg-white overflow-hidden" aria-hidden="true">
+          {[...Array(8)].map((_, i) => (
+            <div key={i} className="absolute top-0 bottom-0 bg-[#0E3B2D]"
+              style={{ left: `${i * 12.5}%`, width: '12.5%', transformOrigin: 'top', transform: 'scaleY(1)' }} />
+          ))}
+        </div>
 
         {/* ═══════════════════════════════════════════════════════════
             MANUFACTURING CAMPUS — Split Layout
