@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background: Brand green rounded square -->
+  <rect width="512" height="512" rx="96" fill="#0E3B2D"/>
+
+  <!-- AA Spaces mark: white geometric "A" structure + orange accent stripe -->
+  <!-- Main large A / arch shape (white) -->
+  <!-- Left leg of A -->
+  <polygon points="80,420 170,420 256,130 212,130" fill="#ffffff"/>
+  <!-- Right leg of A -->
+  <polygon points="302,130 258,130 344,420 432,420" fill="#ffffff"/>
+  <!-- Cross-bar of A (negative space gives open arch look) -->
+  <!-- Left crossbar cut -->
+  <polygon points="168,310 200,310 237,195 205,195" fill="#0E3B2D"/>
+  <!-- Right crossbar cut -->
+  <polygon points="274,195 310,195 347,310 315,310" fill="#0E3B2D"/>
+
+  <!-- Accent diagonal stripes (lower left, like logo) -->
+  <!-- Orange stripe (smallest, leftmost) -->
+  <rect x="82" y="430" width="28" height="58" rx="6" transform="rotate(-18, 96, 450)" fill="#F16A1B"/>
+  <!-- Green stripe 2 -->
+  <rect x="122" y="415" width="28" height="78" rx="6" transform="rotate(-18, 136, 455)" fill="#ffffff" opacity="0.8"/>
+  <!-- Green stripe 3 (tallest) -->
+  <rect x="162" y="395" width="28" height="98" rx="6" transform="rotate(-18, 176, 450)" fill="#ffffff" opacity="0.9"/>
+</svg>
