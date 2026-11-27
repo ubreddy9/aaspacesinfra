@@ -233,114 +233,9 @@ export const DEFAULT_PROJECTS_SEED: Omit<Project, 'id'>[] = [
     status: 'active',
     is_default: true,
   },
-  {
-    code: 'AA / LOG-08',
-    title: 'Medak Mega Logistics & E-Commerce Fulfillment Park',
-    sector: 'Warehouse & Logistics',
-    filter: 'warehouse',
-    client: 'National Logistics Corporation',
-    location: 'Medak Industrial Corridor, Telangana',
-    area: '180,000 Sq. Ft.',
-    tonnage: '1,450 MT',
-    timeline: '68 Days Turnkey',
-    year: '2024',
-    featured: true,
-    description: 'A state-of-the-art regional distribution warehouse featuring 12m clear heights, 24 pre-punched dock leveler bays, and heavy FM2 superflat industrial flooring tie-ins for automated high-bay pallet racking.',
-    highlights: [
-      '12-meter clear height under eaves for multi-tier selective pallet racking systems',
-      '24 integrated loading dock canopies with automated hydraulic leveler pits',
-      '345 MPa high-tensile cold roll-formed galvanized C/Z purlins throughout',
-      'FM2 floor load tie-in ensuring heavy-duty forklift operation without surface wear'
-    ],
-    image: '/assets/projects/file_00000000656881f5b30f4c4fe2ae60f1.png',
-    gallery: [
-      '/assets/projects/file_00000000656881f5b30f4c4fe2ae60f1.png',
-      '/assets/projects/warehouse-01.jpg'
-    ],
-    status: 'active',
-    is_default: true,
-  },
-  {
-    code: 'AA / COLD-09',
-    title: 'Hyderabad Multi-Tier Cold Chain & Agro Processing Terminal',
-    sector: 'Warehouse & Cold Storage',
-    filter: 'warehouse',
-    client: 'Telangana Agro Foods Ltd',
-    location: 'Shamshabad Logistics Zone, Hyderabad',
-    area: '60,000 Sq. Ft.',
-    tonnage: '490 MT',
-    timeline: 'Turnkey Handover',
-    year: '2024',
-    featured: false,
-    description: 'Specialized cold chain facility featuring controlled-atmosphere chambers, continuous polyurethane foam (PUF) insulated sandwich panels, and vapor-sealed structural joints for perishable food preservation.',
-    highlights: [
-      'Vapor-tight structural frame engineered specifically for -25°C cold chamber tie-ins',
-      '150mm PUF sandwich wall and ceiling panels delivering ultra-low heat transmission',
-      'Anti-corrosive epoxy primer and polyurethane coating on all primary steel members',
-      'Uninterrupted temperature preservation reducing commercial refrigeration power load by 28%'
-    ],
-    image: '/assets/projects/coldchain-01.jpg',
-    gallery: [
-      '/assets/projects/coldchain-01.jpg'
-    ],
-    status: 'active',
-    is_default: true,
-  },
-  {
-    code: 'AA / PHARM-10',
-    title: 'Heavy Pharma & Chemical Formulation Plant',
-    sector: 'Industrial & Pharma',
-    filter: 'industrial',
-    client: 'Bio-Pharma Active Ingredients Ltd',
-    location: 'Pashamylaram Industrial Area, Telangana',
-    area: '75,000 Sq. Ft.',
-    tonnage: '580 MT',
-    timeline: '3.5 Months Handover',
-    year: '2023',
-    featured: false,
-    description: 'High-spec pharmaceutical manufacturing shed built to US-FDA cleanroom standards, featuring walkable false ceiling trusses, explosive-proof electrical bays, and specialized acid-resistant floor linings.',
-    highlights: [
-      'Engineered with walkable heavy ceiling steel trusses to house massive HVAC air ducts',
-      'Smooth, dust-resistant internal surfaces compliant with cGMP manufacturing standards',
-      'Designed for extreme environmental seal and controlled positive-pressure differential',
-      'Rapid 3.5-month delivery enabling expedited cleanroom qualification and licensing'
-    ],
-    image: '/assets/projects/pharma-01.jpg',
-    gallery: [
-      '/assets/projects/pharma-01.jpg'
-    ],
-    status: 'active',
-    is_default: true,
-  },
-  {
-    code: 'AA / COM-11',
-    title: 'Cyber Elite Multi-Storey Commercial Steel Complex',
-    sector: 'Commercial & Multi-Storey',
-    filter: 'commercial',
-    client: 'Cyber Horizon Developers',
-    location: 'HITEX / Cyber Corridor, Hyderabad',
-    area: '55,000 Sq. Ft.',
-    tonnage: '430 MT',
-    timeline: '42 Working Days',
-    year: '2024',
-    featured: false,
-    description: 'Multi-storey commercial office building built with high-tensile structural steel columns, composite decking slabs, and architectural facade glazing, cutting overall construction time by 50% compared to RCC.',
-    highlights: [
-      'Multi-storey structural steel frame with shear stud composite metal decking',
-      '50% reduction in foundation dead load allowing leaner substructure engineering',
-      'High architectural flexibility accommodating open-plan corporate work floors',
-      'Turnkey structural skeleton erected in just 42 working days'
-    ],
-    image: '/assets/projects/commercial-01.jpg',
-    gallery: [
-      '/assets/projects/commercial-01.jpg'
-    ],
-    status: 'active',
-    is_default: true,
-  },
 ];
 
-// Deterministic valid UUIDs for default seed projects
+// Deterministic valid UUIDs for default seed projects (7 real projects only)
 const SEED_UUIDS = [
   'a0000001-0000-4000-8000-000000000001',
   'a0000001-0000-4000-8000-000000000002',
@@ -349,10 +244,6 @@ const SEED_UUIDS = [
   'a0000001-0000-4000-8000-000000000005',
   'a0000001-0000-4000-8000-000000000006',
   'a0000001-0000-4000-8000-000000000007',
-  'a0000001-0000-4000-8000-000000000008',
-  'a0000001-0000-4000-8000-000000000009',
-  'a0000001-0000-4000-8000-000000000010',
-  'a0000001-0000-4000-8000-000000000011',
 ];
 
 export function isUuid(val: string): boolean {
