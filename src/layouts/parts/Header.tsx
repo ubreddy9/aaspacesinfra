@@ -86,11 +86,11 @@ export default function Header() {
               +91 98490 28657
             </a>
             <a
-              href="mailto:info@aaspacesinfra.com"
+              href="mailto:connect@aaspacesinfra.com"
               className="flex items-center gap-1.5 hover:text-[#F16A1B] transition-colors text-slate-700"
             >
               <Mail className="w-3 h-3 text-[#0E3B2D]" />
-              <span>info@aaspacesinfra.com</span>
+              <span>connect@aaspacesinfra.com</span>
             </a>
             <div className="flex items-center gap-1.5 text-slate-500">
               <Factory className="w-3 h-3 text-[#F16A1B]" />

@@ -237,7 +237,7 @@ export default function AdminProjectsPage() {
         role: editingTeamMember.role,
         qualification: editingTeamMember.qualification || "",
         experience: editingTeamMember.experience || "1+ Years",
-        email: editingTeamMember.email || "info@aaspacesinfra.com",
+        email: editingTeamMember.email || "connect@aaspacesinfra.com",
         photo: finalPhoto,
         accent: "#0E3B2D",
       });

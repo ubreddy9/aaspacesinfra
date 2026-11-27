@@ -18,7 +18,7 @@ export const DEFAULT_TEAM: TeamMember[] = [
     name: "Mr. B. Upender Reddy",
     role: "Managing Director",
     experience: "28+ Years",
-    email: "info@aaspacesinfra.com",
+    email: "connect@aaspacesinfra.com",
     photo: "/assets/team/upender-reddy.jpg",
     accent: "#0E3B2D",
     qualification: "",
@@ -144,7 +144,7 @@ export async function fetchTeamFromCloud(): Promise<TeamMember[]> {
             name: row.title || "Team Member",
             role: row.location || "Executive",
             experience: row.area || "5+ Years",
-            email: "info@aaspacesinfra.com",
+            email: "connect@aaspacesinfra.com",
             photo: row.image || "/assets/brand/logo.png",
           };
         }
@@ -240,7 +240,7 @@ export async function updateTeamMember(id: string, updates: Partial<TeamMember>)
       name: "Team Member",
       role: "Executive",
       experience: "5+ Years",
-      email: "info@aaspacesinfra.com",
+      email: "connect@aaspacesinfra.com",
       photo: "/assets/brand/logo.png",
     }),
     ...updates,

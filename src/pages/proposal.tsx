@@ -116,7 +116,7 @@ export default function ProposalPage() {
                   <a href="tel:+919849028657" className="hover:text-[#F16A1B] transition-colors">+91 98490 28657</a>
                 </p>
                 <p className="text-xs text-slate-600 mt-1">
-                  <a href="mailto:info@aaspacesinfra.com" className="hover:text-[#F16A1B] transition-colors">info@aaspacesinfra.com</a>
+                  <a href="mailto:connect@aaspacesinfra.com" className="hover:text-[#F16A1B] transition-colors">connect@aaspacesinfra.com</a>
                 </p>
               </div>
             </div>

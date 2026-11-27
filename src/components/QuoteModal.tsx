@@ -224,7 +224,7 @@ export default function QuoteModal({ isOpen, onClose, initialProject }: QuoteMod
                 Our senior structural engineering team is reviewing your project parameters. A preliminary structural concept &amp; budget estimation will be shared within 24 hours.
               </p>
               <div style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, fontWeight: 700, color: "hsl(194 68% 28%)" }}>
-                <ShieldCheck size={16} /> Direct Desk: +91 98490 28657 &bull; info@aaspacesinfra.com
+                <ShieldCheck size={16} /> Direct Desk: +91 98490 28657 &bull; connect@aaspacesinfra.com
               </div>
             </div>
           ) : (

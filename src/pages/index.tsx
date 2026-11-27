@@ -45,7 +45,7 @@ const orgJsonLd = {
       image: "https://aaspacesinfra.com/assets/factory/shadnagar-plant-aerial.jpg",
       description: "Leading Pre-Engineered Building (PEB) design-build and turnkey structural steel infrastructure organization. 4-Acre automated manufacturing plant in Shadnagar, Telangana and Corporate Office at HITEX / Shilpa Layout, Hyderabad.",
       telephone: "+91-9542445555",
-      email: "info@aaspacesinfra.com",
+      email: "connect@aaspacesinfra.com",
       priceRange: "$$$",
       address: {
         "@type": "PostalAddress",

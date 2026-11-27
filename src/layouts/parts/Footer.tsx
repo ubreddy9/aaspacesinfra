@@ -157,7 +157,7 @@ export default function Footer() {
 
             <div className="flex items-center space-x-2.5 text-xs text-slate-400">
               <Mail className="w-4 h-4 text-[#F16A1B] shrink-0" />
-              <span>info@aaspacesinfra.com</span>
+              <span>connect@aaspacesinfra.com</span>
             </div>
           </div>
 
