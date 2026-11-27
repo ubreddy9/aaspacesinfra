@@ -155,7 +155,7 @@ export default function HomePage() {
     {
       tag: "Aerospace & Manufacturing",
       tagColor: "#0E3B2D",
-      image: "/assets/projects/azad-01.jpg",
+      image: "/assets/sectors/sector-aerospace-manufacturing.jpg",
       title: "Industrial & Aerospace Manufacturing Sheds",
       desc: "High-precision industrial factories housing heavy machinery, automated gantry crane systems up to 30T, and strict climate control. Proven through Azad Engineering's 65,000 sq.ft facility in 48 days.",
       specs: ["Clear Spans Up to 60m", "Automated SAW Welding"]
@@ -163,7 +163,7 @@ export default function HomePage() {
     {
       tag: "Logistics & Heavy Steel",
       tagColor: "#F16A1B",
-      image: "/assets/projects/sri-raj-01.jpg",
+      image: "/assets/sectors/sector-logistics-warehouse.jpg",
       title: "Integrated Steel Plants & Mega Logistics Hubs",
       desc: "Massive warehousing distribution hubs and steel manufacturing plants built to accommodate high-traffic forklift logistics, automated dock levelers, and 2.5L+ sq.ft scales.",
       specs: ["FM2 Superflat Floors", "100% Leak-Proof Roof"]
@@ -171,7 +171,7 @@ export default function HomePage() {
     {
       tag: "Grand Event Centers",
       tagColor: "#0E3B2D",
-      image: "/assets/projects/ananda-02.jpg",
+      image: "/assets/sectors/sector-convention-hall.jpg",
       title: "Column-Free Grand Convention Pavilions",
       desc: "Aesthetic structural architecture combining massive 45m+ clear spans with acoustic sandwich insulation, glass facade framing, and grand porticos built to host thousands of guests.",
       specs: ["Acoustic Thermal Insulation", "Architectural Glazing"]
@@ -179,7 +179,7 @@ export default function HomePage() {
     {
       tag: "Commercial & Retail",
       tagColor: "#F16A1B",
-      image: "/assets/projects/reliance-01.jpg",
+      image: "/assets/sectors/sector-commercial-retail.jpg",
       title: "Commercial Hypermarkets & Multi-Storey Frames",
       desc: "Multi-storey structural steel frameworks with composite metal decking, rapid erection timelines, and 50% lighter foundation loads compared to conventional RCC.",
       specs: ["Fast-Track Night Shifts", "High Footfall Design"]
